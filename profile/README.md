@@ -51,12 +51,6 @@ All repositories follow the same process:
 
 Please don't push branches directly to organization repositories.
 
-## License
-
-No license is specified for these projects. Unless stated otherwise in a repository, all rights are reserved by the author.
-
-## Contributors
-
 <p align="center">
   <a href="https://github.com/Hydenix/shell/graphs/contributors"><img alt="contributors" src="https://shieldcn.dev/contributors/Hydenix/shell.svg?mode=dark" /></a>
 </p>
